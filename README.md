@@ -10,7 +10,6 @@ Currently, I'm focused on mastering **Java Backend Development** with **Spring B
 
 ## 👨‍💻 About Me
 
-* 🎓 B.Tech IT Student at GL Bajaj Institute of Technology and Management
 * 🌱 Currently learning **Spring Boot**, **PostgreSQL**, **Redis**, **AWS**, and **System Design**
 * 💡 Interested in Backend Development, Cloud Computing, and Distributed Systems
 * 📱 Previously built multiple React Native applications
